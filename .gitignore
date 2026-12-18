@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.sqlite3
+.DS_Store
+
+# Sensitive files and local data
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+dist/
+*.dump
+*.sql
+__pycache__/
